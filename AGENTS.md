@@ -7,3 +7,5 @@ Use verified public professional names, actual designations, current approved bi
 The generator is intentionally offline and does not automatically publish every future Jane record. Review data before running it. Matching data in `script.js` has separate age/topic requirements: review it in the same onboarding update, using confirmed scope rather than inferring child eligibility from a generic biography.
 
 Verify that homepage card IDs match team profile IDs, all portraits load, Jane links point to the correct practitioner, and both mobile and desktop layouts work. Add new public routes to `sitemap.xml`.
+
+Matcher identities and portraits are generated with `python3 scripts/build-matcher.py` from `data/team.json` and separately reviewed `data/matching-scope.json`. Run it after team edits. Do not add matching scope for a directory-only practitioner without verified clearance and supported age/topic fields. Public directory presence is not matching clearance.

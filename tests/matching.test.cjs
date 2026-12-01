@@ -32,3 +32,14 @@ for (const language of languages) {
 assert.equal(rankMatches({language:'Arabic',age:'adult',topics:['depression'],style:''})[0].name, 'Sana Choghri');
 assert.equal(rankMatches({language:'Unsupported',age:'adult',topics:[],style:''}).length, 0);
 console.log(`Passed ${cases} language/age/concern/style combinations and source-list checks.`);
+
+const directory = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/team.json'), 'utf8'));
+for (const therapist of matchTherapists) {
+  const profile = directory.find(t => t.id === therapist.id);
+  assert.ok(profile, 'Matcher entry must have an approved directory profile');
+  assert.equal(therapist.photo, profile.photo, 'Matcher portrait must follow directory');
+  assert.ok(fs.existsSync(path.join(__dirname, '..', therapist.photo)));
+  assert.equal(therapist.bio, profile.bio);
+}
+assert.equal(matchTherapists.find(t=>t.id===19).ages.join(','),'adult');
+assert.ok(!matchTherapists.some(t=>[8,10,11,20].includes(t.id)), 'Unverified additions stay out pending scope/clearance');

@@ -27,7 +27,7 @@
   banner.setAttribute('aria-labelledby', 'analytics-choice-title');
   banner.innerHTML = `<div><strong id="analytics-choice-title">Your privacy, your choice</strong>
     <p>May we use optional Google Analytics cookies to understand visits and clicks on booking, contact and callback-form links? Google receives usage and device data. We do not send your matching answers, selected therapist, messages or booking details. Declining will not affect your care or use of this site.</p>
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a></div>
+    <a href="/privacy/">Website privacy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a></div>
     <div class="analytics-actions"><button type="button" data-choice="decline">Decline analytics</button><button type="button" data-choice="allow">Allow analytics</button></div>`;
   banner.hidden = choice !== null;
   document.body.append(banner);

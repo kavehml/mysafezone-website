@@ -3,7 +3,7 @@
     "id": 12,
     "name": "Pablo Allen",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-12.png",
+    "photo": "/assets/team-12.webp",
     "languages": [
       "English",
       "Spanish"
@@ -16,7 +16,7 @@
     "id": 9,
     "name": "Keerat Aujla",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-9.jpg",
+    "photo": "/assets/team-9.webp",
     "languages": [
       "English",
       "Hindi",
@@ -30,7 +30,7 @@
     "id": 18,
     "name": "Nicholas Bonk",
     "credential": "Registered Psychotherapist",
-    "photo": "/assets/team-18.jpg",
+    "photo": "/assets/team-18.webp",
     "languages": [
       "English"
     ],
@@ -42,7 +42,7 @@
     "id": 8,
     "name": "Jennica Campbell",
     "credential": "Registered Therapeutic Counsellor",
-    "photo": "/assets/team-8.jpg",
+    "photo": "/assets/team-8.webp",
     "languages": [
       "English"
     ],
@@ -54,7 +54,7 @@
     "id": 16,
     "name": "Sana Choghri",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-16.jpg",
+    "photo": "/assets/team-16.webp",
     "languages": [
       "English",
       "Arabic"
@@ -67,7 +67,7 @@
     "id": 10,
     "name": "Denise Elliott",
     "credential": "Registered Social Worker",
-    "photo": "/assets/team-10.jpg",
+    "photo": "/assets/team-10.webp",
     "languages": [
       "English"
     ],
@@ -79,7 +79,7 @@
     "id": 11,
     "name": "Christopher Hillier",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-11.jpg",
+    "photo": "/assets/team-11.webp",
     "languages": [
       "English"
     ],
@@ -91,7 +91,7 @@
     "id": 15,
     "name": "Oluwatosin JolaOluwa",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-15.png",
+    "photo": "/assets/team-15.webp",
     "languages": [
       "English"
     ],
@@ -103,7 +103,7 @@
     "id": 20,
     "name": "Ashley Lecce",
     "credential": "Registered Psychotherapist (Qualifying)",
-    "photo": "/assets/team-20.jpg",
+    "photo": "/assets/team-20.webp",
     "languages": [
       "English"
     ],
@@ -115,7 +115,7 @@
     "id": 14,
     "name": "Kavya Muraly",
     "credential": "Registered Social Worker (MSW, RSW)",
-    "photo": "/assets/team-14.jpg",
+    "photo": "/assets/team-14.webp",
     "languages": [
       "English",
       "Hindi",
@@ -130,7 +130,7 @@
     "id": 19,
     "name": "Jibin Vadakkemuriyil John",
     "credential": "Registered Social Worker (MSW, RSW)",
-    "photo": "/assets/team-19.jpg",
+    "photo": "/assets/team-19.webp",
     "languages": [
       "English",
       "Tamil",
@@ -144,7 +144,7 @@
     "id": "farnoosh-fakoorziba",
     "name": "Farnoosh Fakoorziba",
     "credential": "Registered Dietitian (RD)",
-    "photo": "/assets/farnoosh-fakoorziba.jpg",
+    "photo": "/assets/farnoosh-fakoorziba.webp",
     "languages": [
       "English",
       "Farsi"

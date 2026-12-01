@@ -1,0 +1,112 @@
+[
+  {
+    "id": 12,
+    "ages": [
+      "child",
+      "teen",
+      "adult"
+    ],
+    "topics": [
+      "anxiety",
+      "trauma",
+      "relationships",
+      "transitions"
+    ],
+    "styles": [
+      "understand"
+    ],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 9,
+    "ages": [
+      "adult"
+    ],
+    "topics": [
+      "anxiety",
+      "depression",
+      "trauma",
+      "grief",
+      "relationships",
+      "transitions"
+    ],
+    "styles": [],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 18,
+    "ages": [
+      "child",
+      "teen",
+      "adult"
+    ],
+    "topics": [
+      "newcomer"
+    ],
+    "styles": [
+      "tools"
+    ],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 16,
+    "ages": [
+      "child",
+      "teen",
+      "adult"
+    ],
+    "topics": [
+      "newcomer"
+    ],
+    "styles": [
+      "tools"
+    ],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 15,
+    "ages": [
+      "child",
+      "teen",
+      "adult"
+    ],
+    "topics": [
+      "anxiety",
+      "depression",
+      "trauma",
+      "stress",
+      "relationships",
+      "grief",
+      "transitions",
+      "newcomer"
+    ],
+    "styles": [],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 14,
+    "ages": [
+      "child",
+      "teen",
+      "adult"
+    ],
+    "topics": [
+      "transitions"
+    ],
+    "styles": [],
+    "source": "Previously published matching scope, reviewed 2026-11-16; requires review when clinician scope changes."
+  },
+  {
+    "id": 19,
+    "ages": [
+      "adult"
+    ],
+    "topics": [
+      "newcomer"
+    ],
+    "styles": [
+      "tools"
+    ],
+    "source": "Current approved directory bio explicitly describes adult care; child/teen recommendations withheld pending verification, 2026-12-01."
+  }
+]
