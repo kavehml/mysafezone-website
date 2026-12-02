@@ -1279,3 +1279,12 @@ h1 {
 .preferred-source p{line-height:1.65;max-width:780px}
 .preferred-source .button{white-space:normal;text-align:center;line-height:1.5}
 @media(max-width:780px){main>.preferred-source{margin:24px 20px}.reader-guide>.preferred-source{margin:24px 0}}
+
+/* Keep help reachable alongside booking on small screens. */
+.booking-help-link { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+#booking-help { scroll-margin-top: 100px; }
+@media (max-width: 680px) {
+  .site-header:has(.booking-help-link) { gap: .5rem; flex-wrap: wrap; }
+  .site-header .site-nav { gap: .7rem; flex-wrap: wrap; }
+  .site-header .booking-help-link { font-size: .82rem; }
+}
