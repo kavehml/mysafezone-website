@@ -48,3 +48,9 @@
  .home-editorial #nutrition,.home-editorial .locations,.home-editorial .therapy-faq,.home-editorial .preferred-source{padding:40px 0}.home-editorial .therapy-faq summary{font-size:1.0625rem}.home-editorial .booking-help{display:block;padding:48px 24px}.home-editorial .booking-help-actions{margin-top:28px;align-items:stretch}.home-editorial .booking-help-actions .button{width:100%}.home-editorial .site-footer{grid-template-columns:1fr;padding:40px 24px;gap:24px}.home-editorial .site-footer p{grid-column:auto}
 }
 @media(prefers-reduced-motion:reduce){.home-editorial *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Keep both starting paths visible before the directory. */
+.editorial-primary-actions{display:flex;flex-wrap:wrap;gap:12px}
+.home-editorial .editorial-match-button{background:transparent;border:1px solid var(--deep-sea);color:var(--deep-sea)}
+.home-editorial .editorial-match-button:hover{background:var(--editorial-sage)}
+@media(max-width:680px){.editorial-primary-actions{flex-direction:column;align-items:stretch}.editorial-primary-actions .button{width:100%;white-space:normal;text-align:center}}
