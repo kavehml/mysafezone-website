@@ -14,15 +14,21 @@ for t in team:
         assert t.get('contactUrl', '').startswith('mailto:care@mysafezone.ca')
 def image(t):
     return f'<img src="{esc(t["photo"])}" width="400" height="520" loading="lazy" alt="{esc(t["name"])}">'
+def availability_notice(t):
+    return '<p class="match-small">Online booking is temporarily unavailable. Contact our team with questions.</p>' if t.get('onlineBookingAvailable') is False else ''
 def card(t):
     url=f'/team/#therapist-{t["id"]}'
-    return f'''<article class="therapist-card"><a class="therapist-photo-link" href="{url}" aria-label="Read {esc(t['name'])}'s profile">{image(t)}</a><div><h3><a href="{url}">{esc(t['name'])}</a></h3><p class="therapist-credential">{esc(t['credential'])}</p><p class="match-small">{esc(', '.join(t['languages']))}</p><a class="button button-primary" href="{url}">Read profile<span class="sr-only"> for {esc(t['name'])}</span> →</a></div></article>'''
+    return f'''<article class="therapist-card"><a class="therapist-photo-link" href="{url}" aria-label="Read {esc(t['name'])}'s profile">{image(t)}</a><div><h3><a href="{url}">{esc(t['name'])}</a></h3><p class="therapist-credential">{esc(t['credential'])}</p><p class="match-small">{esc(', '.join(t['languages']))}</p>{availability_notice(t)}<a class="button button-primary" href="{url}">Read profile<span class="sr-only"> for {esc(t['name'])}</span> →</a></div></article>'''
 def profile(t):
     paragraphs=''.join('<p>'+esc(p.strip())+'</p>' for p in t['bio'].split('\n') if p.strip())
     booking_url = t.get('janeUrl') or t['contactUrl']
     booking_label = 'View times &amp; book in Jane' if t.get('janeUrl') else 'Ask about an appointment'
+    if t.get('onlineBookingAvailable') is False:
+        booking_url = '/#booking-help'
+        booking_label = 'Contact our team'
+    booking_preposition = 'about' if t.get('onlineBookingAvailable') is False else 'with'
     fees = '<p class="team-fees">'+esc(t['fees'])+'</p>' if t.get('fees') else ''
-    return f'''<article class="team-profile" id="therapist-{t['id']}" aria-labelledby="name-{t['id']}">{image(t)}<div><h2 id="name-{t['id']}">{esc(t['name'])}</h2><p class="therapist-credential">{esc(t['credential'])}</p><p class="team-languages">Languages: {esc(', '.join(t['languages']))}</p>{paragraphs}{fees}<a class="button button-primary" href="{esc(booking_url)}" target="_blank" rel="noopener">{booking_label}<span class="sr-only"> with {esc(t['name'])}</span> →</a><p class="match-small"><a href="#team-directory">Back to the team ↑</a></p></div></article>'''
+    return f'''<article class="team-profile" id="therapist-{t['id']}" aria-labelledby="name-{t['id']}">{image(t)}<div><h2 id="name-{t['id']}">{esc(t['name'])}</h2><p class="therapist-credential">{esc(t['credential'])}</p><p class="team-languages">Languages: {esc(', '.join(t['languages']))}</p>{paragraphs}{fees}{availability_notice(t)}<a class="button button-primary" href="{esc(booking_url)}" target="_blank" rel="noopener">{booking_label}<span class="sr-only"> {booking_preposition} {esc(t['name'])}</span> →</a><p class="match-small"><a href="#team-directory">Back to the team ↑</a></p></div></article>'''
 home=ROOT/'index.html';s=home.read_text()
 start='<!-- TEAM CARDS START -->';end='<!-- TEAM CARDS END -->'
 if start not in s:
@@ -51,7 +57,7 @@ if community.exists():
     cards = []
     for t in team:
         service = 'Nutrition counselling' if t in nutrition else 'Therapy & counselling'
-        cards.append(f'''<article class="community-person"><a class="person-portrait" href="/team/#therapist-{t['id']}" aria-label="Read {esc(t['name'])}'s profile">{image(t)}</a><div><p class="person-service">{esc(service)}</p><h3><a href="/team/#therapist-{t['id']}">{esc(t['name'])}</a></h3><p class="person-credential">{esc(t['credential'])}</p><p class="person-languages">{esc(', '.join(t['languages']))}</p><a class="text-link" href="/team/#therapist-{t['id']}">Read profile<span class="sr-only"> for {esc(t['name'])}</span> →</a></div></article>''')
+        cards.append(f'''<article class="community-person"><a class="person-portrait" href="/team/#therapist-{t['id']}" aria-label="Read {esc(t['name'])}'s profile">{image(t)}</a><div><p class="person-service">{esc(service)}</p><h3><a href="/team/#therapist-{t['id']}">{esc(t['name'])}</a></h3><p class="person-credential">{esc(t['credential'])}</p><p class="person-languages">{esc(', '.join(t['languages']))}</p>{availability_notice(t)}<a class="text-link" href="/team/#therapist-{t['id']}">Read profile<span class="sr-only"> for {esc(t['name'])}</span> →</a></div></article>''')
     for label, content in [('PORTRAITS', portraits), ('COUNTS', counts), ('TEAM', '\n'.join(cards))]:
         start, end = f'<!-- COMMUNITY {label} START -->', f'<!-- COMMUNITY {label} END -->'
         assert source.count(start) == source.count(end) == 1, label

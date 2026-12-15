@@ -7,6 +7,8 @@ scopes=json.loads((ROOT/'data/matching-scope.json').read_text())
 rows=[]
 for scope in scopes:
     t=team[scope['id']]
+    if t.get('onlineBookingAvailable') is False:
+        continue
     assert t.get('janeUrl'), 'Matcher requires a therapy booking profile'
     assert (ROOT/t['photo'].lstrip('/')).is_file()
     rows.append({**{k:t[k] for k in ('id','name','bio','photo','languages')}, **{k:scope[k] for k in ('ages','topics','styles')}})
